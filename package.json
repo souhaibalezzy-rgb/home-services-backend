@@ -1,0 +1,24 @@
+{
+  "name": "home-services-backend",
+  "version": "1.0.0",
+  "description": "Backend API for a home services platform (Express + Supabase)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["express", "supabase", "home-services"],
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "helmet": "^7.2.0",
+    "morgan": "^1.10.0"
+  }
+}
